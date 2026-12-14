@@ -11,10 +11,6 @@ def main() -> None:
     )
     checks = (
         ('NDA GBB site', lambda: check_site.check_site(url=os.getenv('NDA_GBB_SITE'))),
-        ('NDA GBB database', lambda: check_site.check_database(
-            connection=os.getenv('NDA_GBB_DB_CONNECTION'),
-            database_name='NDA GBB',
-        )),
         ('Habit Tracker site', lambda: check_site.check_site(url=os.getenv('HABIT_TRACKER_SITE'))),
     )
     failed_checks = []
